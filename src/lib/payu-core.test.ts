@@ -40,7 +40,7 @@ describe("PayU test payment validation", () => {
     );
     assert.equal(
       payuResponseHashInput({ status: "success", additionalCharges: "1.00", txnid: "t1" }, "salt"),
-      "1.00|salt|success|||||||||||t1|||||",
+      "1.00|salt|success|||||||||||||||t1|",
     );
   });
 
